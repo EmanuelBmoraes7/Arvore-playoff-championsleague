@@ -26,7 +26,7 @@ Simulação de um torneio de futebol no formato eliminatório (mata-mata) usando
 Requisito: Python 3 (não usa nenhuma biblioteca externa).
 
 ```bash
-python mata_mata.py
+python main.py
 ```
 
 A saída mostra cada partida, fase por fase (oitavas, quartas, semifinal, final), até anunciar o campeão.
